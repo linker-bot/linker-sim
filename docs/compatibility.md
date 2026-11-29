@@ -16,10 +16,12 @@ MuJoCo’s [v1.0.0](https://github.com/linker-bot/linker-sim-mujoco/tree/v1.0.0)
 
 ## Assets and policies · 资产与策略
 
+[Asset catalog](https://github.com/linker-bot/linker-sim-assets) · [中文资产目录](https://github.com/linker-bot/linker-sim-assets/blob/main/README.zh-CN.md) · [v1.0.0 source ZIP / 源码包](https://github.com/linker-bot/linker-sim-assets/archive/refs/tags/v1.0.0.zip)
+
 | Used by / 使用方 | Asset or data / 资产或数据 | Version and terms / 版本与使用说明 |
 | --- | --- | --- |
-| Viser | Robot models, meshes and hand decoders / 机器人模型、网格和手部解码器 | [linker-sim-assets @ 321a1af](https://github.com/linker-bot/linker-sim-assets/tree/321a1afc4db70ec5366eafc556f03626e6e848ba) · pinned Git submodule + Git LFS |
-| MuJoCo, Isaac | LW-v0 workstation / 工作站 | [linker-lw-v0 · assets v1.0.0](https://github.com/linker-bot/linker-sim-assets/tree/v1.0.0) |
+| Viser | `linker-robot-assets` · A7 Lite models, meshes and hand decoders / 机器人模型、网格和手部解码器 | [linker-sim-assets @ 321a1af](https://github.com/linker-bot/linker-sim-assets/tree/321a1afc4db70ec5366eafc556f03626e6e848ba) · pinned Git submodule + Git LFS |
+| MuJoCo, Isaac | `linker-lw-v0` · LW-v0 workstation / 工作站 | [linker-lw-v0 · assets v1.0.0](https://github.com/linker-bot/linker-sim-assets/tree/v1.0.0) |
 | MuJoCo, Isaac | YCB grasp weights and objects / 抓取权重与物体 | [ycb-grasp-0.3.0](https://github.com/linker-bot/linker-sim-isaac/releases/tag/ycb-grasp-0.3.0) · weights for non-commercial research only / 权重仅供非商业研究使用 · [manifest and object terms](https://github.com/linker-bot/linker-sim-isaac/blob/v2.0.0/policy-gallery/ycb-grasp/manifest.yaml) |
 
 Project licenses / 项目代码许可 · [Viser (MIT)](https://github.com/linker-bot/linker-sim-viser/blob/v0.1.0/LICENSE) · [MuJoCo (Apache-2.0)](https://github.com/linker-bot/linker-sim-mujoco/blob/4e435efb77f0a88f71ac820e8ce44e52b940d677/LICENSE) · [Isaac (Apache-2.0)](https://github.com/linker-bot/linker-sim-isaac/blob/v2.0.0/LICENSE).
