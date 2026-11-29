@@ -2,6 +2,8 @@
 
 [English](README.md) · 简体中文
 
+![Linker Sim 双臂工作站与 Viser、MuJoCo、Isaac Lab 三个项目](docs/images/banner.png)
+
 回放一次真实采集、在笔记本上操作一台工作站，或在 GPU 上开发并行任务。从你的数据和机器出发，选择对应项目。
 
 ## 快速开始

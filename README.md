@@ -2,6 +2,8 @@
 
 English · [简体中文](README_zh.md)
 
+![Linker Sim dual-arm workstation with Viser, MuJoCo and Isaac Lab](docs/images/banner.png)
+
 Replay a recording, drive a workstation on your laptop, or build a parallel task on a GPU. Choose a project for the data and hardware you have.
 
 ## Quick start
