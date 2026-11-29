@@ -16,6 +16,13 @@ Follow the installation steps linked in the Project column. Run the first comman
 | Drive LW-v0 on an Apple Silicon Mac or Linux CPU | [linker-sim-mujoco](https://github.com/linker-bot/linker-sim-mujoco/blob/4e435efb77f0a88f71ac820e8ce44e52b940d677/README.md) | `uv run linker-sim-mujoco play` | Open the printed URL and click the scene. Press `I` or `K` to move the palm target and watch the arm follow. |
 | Build parallel environments or training tasks on Linux with an NVIDIA GPU | [linker-sim-isaac](https://github.com/linker-bot/linker-sim-isaac/blob/v2.0.0/README.md) | `uv run python examples/first_sim.py` | Runs headless. After 600 steps, the policy observation shape is `(16, 52)`. |
 
+## Robot models and downloads
+
+Browse the [asset catalog](https://github.com/linker-bot/linker-sim-assets) for URDF, MJCF, meshes and verification status.
+
+- **MuJoCo and Isaac Lab** use the `linker-lw-v0` package for LW-v0. To inspect the workstation, individual arms or hands in your own tools, [download the v1.0.0 source ZIP](https://github.com/linker-bot/linker-sim-assets/archive/refs/tags/v1.0.0.zip).
+- **Viser replay** uses A7 Lite models and hand decoders from `linker-robot-assets` at `321a1af`. Follow the [Viser setup](https://github.com/linker-bot/linker-sim-viser/blob/v0.1.0/README.md#quick-start) to fetch the pinned submodule and its meshes with Git LFS.
+
 ## Workflows
 
 ```mermaid

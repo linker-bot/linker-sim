@@ -16,6 +16,13 @@
 | 在 Apple Silicon Mac 或 Linux CPU 上操作 LW-v0 | [linker-sim-mujoco](https://github.com/linker-bot/linker-sim-mujoco/blob/4e435efb77f0a88f71ac820e8ce44e52b940d677/docs/zh-CN/README.md) | `uv run linker-sim-mujoco play` | 打开终端输出的网址并点击场景。按 `I` 或 `K`，机械臂会跟随掌心目标移动。 |
 | 在 Linux + NVIDIA GPU 上运行并行环境或开发训练任务 | [linker-sim-isaac](https://github.com/linker-bot/linker-sim-isaac/blob/v2.0.0/docs/zh-CN/README.md) | `uv run python examples/first_sim.py` | 无显示器也可运行。完成 600 步后，策略观测形状为 `(16, 52)`。 |
 
+## 机器人模型与下载
+
+[资产目录](https://github.com/linker-bot/linker-sim-assets/blob/main/README.zh-CN.md)列出了 URDF、MJCF、网格及各模型的验证状态。
+
+- **MuJoCo 和 Isaac Lab** 通过 `linker-lw-v0` 包加载 LW-v0。在自己的工具中查看整台工作站、单个机械臂或灵巧手，可[下载 v1.0.0 源码包](https://github.com/linker-bot/linker-sim-assets/archive/refs/tags/v1.0.0.zip)。
+- **Viser 回放**使用 `linker-robot-assets` 在 `321a1af` 的 A7 Lite 模型和手部解码器。按 [Viser 安装说明](https://github.com/linker-bot/linker-sim-viser/blob/v0.1.0/README_zh.md#快速开始)拉取固定版本的子模块，并使用 Git LFS 下载网格。
+
 ## 工作流程
 
 ```mermaid
